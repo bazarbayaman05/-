@@ -1,0 +1,6 @@
+{
+  "name": "Проклятый Дом",
+  "description": "3D хоррор-игра от первого лица: исследуйте заброшенный особняк, выполняйте задания, находите ключи и спаситесь от сверхъестественного существа.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
